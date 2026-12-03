@@ -78,16 +78,9 @@ Full-Stack Developer skilled in **Next.js, Node.js, and MySQL**, with experience
 
 ---
 
-## 📊 GitHub Stats:
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=dotsatya&theme=0)](https://git-wrapped.com/profiles/dotsatya)
 
-<!-- <div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=dotsatya&theme=transparent&hide_border=true" height="170" />
-  <img src="https://dotsatya-github-stats.vercel.app/api/top-langs/?username=dotsatya&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="170" />
-</div> -->
 
-<!-- <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=dotsatya&theme=radical&radius=10" alt="dotsatya's Activity Graph" />
-</p> -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
